@@ -166,7 +166,7 @@ cat > report/main.tex << 'EOF'
     \vfill
     \begin{tabular}{rl}
         \textbf{Name:} & Daniel Weindl \\
-        \textbf{Studiengang:} & Automatisierungstechnik \\
+        \textbf{Studiengang:} & Robotic Systems Engineering \\
         \textbf{Datum:} & \today \\
     \end{tabular}
 
